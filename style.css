@@ -1527,3 +1527,21 @@ h4 {
 .lightbox-close:hover {
     color: var(--primary-color);
 }
+/* Cookie lišta (CookieConsent v3) – barvy webu */
+#cc-main {
+    --cc-font-family: var(--font-body);
+    --cc-btn-primary-bg: var(--primary-color);
+    --cc-btn-primary-border-color: var(--primary-color);
+    --cc-btn-primary-hover-bg: var(--primary-dark);
+    --cc-btn-primary-hover-border-color: var(--primary-dark);
+    --cc-btn-primary-color: #fff;
+    --cc-btn-primary-hover-color: #fff;
+    --cc-toggle-on-bg: var(--primary-color);
+    --cc-modal-border-radius: 4px;
+    --cc-btn-border-radius: 2px;
+}
+
+#cc-main .cm__title,
+#cc-main .pm__title {
+    font-family: var(--font-heading);
+}

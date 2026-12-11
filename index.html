@@ -3,6 +3,24 @@
 
 <head>
     <meta charset="UTF-8">
+    <!-- Google Consent Mode v2: výchozí stav (musí být před GTM) -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('consent', 'default', {
+            ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+            analytics_storage: 'denied', wait_for_update: 500
+        });
+    </script>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-PNLG6H59');</script>
+    <!-- End Google Tag Manager -->
+    <!-- Cookie lišta (CookieConsent v3) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.1.0/dist/cookieconsent.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kamenictví Obelisk | Kamenosochařské a kamenické práce</title>
     <meta name="description"
@@ -61,6 +79,10 @@
 </head>
 
 <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PNLG6H59"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
 
     <!-- Header / Navigation -->
     <header class="header">
@@ -314,7 +336,7 @@
                 </div>
 
                 <div class="contact-form-wrapper">
-                    <form class="contact-form" action="https://formsubmit.co/info@obeliskhb.com" method="POST">
+                    <form class="contact-form" action="https://formsubmit.co/info@obeliskhb.cz" method="POST">
                         <!-- Honeypot anti-spam -->
                         <input type="text" name="_honey" style="display:none">
                         <!-- Custom subject -->
@@ -374,6 +396,7 @@
         <div class="footer-bottom">
             <p>&copy; 2026 Libor Šimon - kamenictví Obelisk</p>
             <p>web by <a href="https://paveldutka.com">Pavel Dutka</a></p>
+            <p><a href="#" data-cc="show-preferencesModal">Nastavení cookies</a></p>
         </div>
     </footer>
 
@@ -478,6 +501,11 @@
             }
         });
     </script>
+    <!-- Cookie lišta + Consent Mode -->
+    <script src="https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.1.0/dist/cookieconsent.umd.js"></script>
+    <script src="js/cookies.js"></script>
+    <!-- Kopie poptávek do Google Sheetu + UTM/gclid -->
+    <script src="js/poptavky.js"></script>
 </body>
 
 </html>
